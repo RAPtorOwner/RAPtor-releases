@@ -1,15 +1,15 @@
 {
-  "version": "0.2.11",
-  "notes": "RAPtor 0.2.11 (beta): item charts use Rolimons' own RAP history, Rolimons tag pictures, good trade alerts, date picker stops at today",
-  "pub_date": "2026-11-27T09:59:59Z",
+  "version": "0.2.12",
+  "notes": "RAPtor 0.2.12 (beta): several Roblox accounts, app polish, Today button in chart calendars, chart note fix",
+  "pub_date": "2026-11-28T21:03:09Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTEzL21HaG1zZy8xekxpU0Q2WUk0UDBuMmcyamFWR2wyTWk5WmxmcXZTVmNlWjMxMUV4emJlemRWcG1ydERDeHhiWkxlTzQyT2gxMStRV2d6S0FCQ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzczNTg0CWZpbGU6UkFQdG9yXzAuMi4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjExCkZZb2dTeGhGTjA2QjVGdDhLemZhTEthRmIwdHF6RU5NUE92SlpVZ3RWUUNBM09SOWJob2VTZ09RMkF3dk1IVTlqNXloWjhQdHlrM3QzVm95cTkyMER3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.11/RAPtor_0.2.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcStlY0J0SmxYVm9qeVc2aE96UzNVb2hDMTBEcFpmV1BvU3RPemVxMERMeTZrdFBMaG1mTi9zRFowWVNNektBM0NVTmZENVllUEY0dFNKamdXMlF1OUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk5Nzc1CWZpbGU6UkFQdG9yXzAuMi4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEyClA4ZjczQVE5ZStDRzA3K2I5K3Eyc1owVDN4enBzcXpDaWY2dkFhWk94UTRqUlQ3VHB6SUFzYkFVN3k1NkVvUHhtaDlMand4eG9mdXJaTXUyYUQ4cURRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.12/RAPtor_0.2.12_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTEzL21HaG1zZy8xekxpU0Q2WUk0UDBuMmcyamFWR2wyTWk5WmxmcXZTVmNlWjMxMUV4emJlemRWcG1ydERDeHhiWkxlTzQyT2gxMStRV2d6S0FCQ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzczNTg0CWZpbGU6UkFQdG9yXzAuMi4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjExCkZZb2dTeGhGTjA2QjVGdDhLemZhTEthRmIwdHF6RU5NUE92SlpVZ3RWUUNBM09SOWJob2VTZ09RMkF3dk1IVTlqNXloWjhQdHlrM3QzVm95cTkyMER3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.11/RAPtor_0.2.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcStlY0J0SmxYVm9qeVc2aE96UzNVb2hDMTBEcFpmV1BvU3RPemVxMERMeTZrdFBMaG1mTi9zRFowWVNNektBM0NVTmZENVllUEY0dFNKamdXMlF1OUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk5Nzc1CWZpbGU6UkFQdG9yXzAuMi4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEyClA4ZjczQVE5ZStDRzA3K2I5K3Eyc1owVDN4enBzcXpDaWY2dkFhWk94UTRqUlQ3VHB6SUFzYkFVN3k1NkVvUHhtaDlMand4eG9mdXJaTXUyYUQ4cURRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.12/RAPtor_0.2.12_x64-setup.exe"
     }
   }
 }
