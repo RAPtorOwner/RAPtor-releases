@@ -1,15 +1,15 @@
 {
-  "version": "0.2.18",
-  "notes": "RAPtor 0.2.18 (beta): Catalog v2, New traders off, 90-day value-changes line off; website charts no longer hang on a slow Internet Archive",
-  "pub_date": "2026-11-29T01:26:05Z",
+  "version": "0.2.19",
+  "notes": "RAPtor 0.2.19 (beta): predictions (Likely to rise / dropping) back on in the app",
+  "pub_date": "2026-11-29T01:36:16Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXpHUCt3bWZMNEtvcnBLeXNic1NlSWQ0Y0xDMk9lTCsvalB3c0llZEt3TzVOZTVXNGZtUWdTOGpZa0czSkE5eE1aeWU4UDhYRHRPZkFUNW1rWlEwcmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE1NTUyCWZpbGU6UkFQdG9yXzAuMi4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjE4Cjg0dENENk50OGtvdEh0cFFOOGltUVdxc25JYnAwTDQyYnFUVzhKdHdXeVhtai9CVVZpYVlIM0ZkYzJUNlgwQTJCTTJ5eEVOaUFMakRJVUt2NTZ6TUNnPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.18/RAPtor_0.2.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXp5Wm5SbnFZSktJdUJKOHZyajlFODh4cDdwZGZZMnA5RXpYLy9WRDBudnAvcjlPYjBRa0doSG53UHAwWVhtdjdRMkRKcHZhOWNmR3FobEVLOUk5MndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE2MTY1CWZpbGU6UkFQdG9yXzAuMi4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjE5CnZQTVV4VDVkbGlqd29VUk5XOGR6Y0lYM2psSjcyME5mSnNNUkcwN1Ardzg5bFpXQVAyaTVzKyttUE10WmVWV0h5T1RaT1ptU01rVWVrTE9hdTAwWUJRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.19/RAPtor_0.2.19_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXpHUCt3bWZMNEtvcnBLeXNic1NlSWQ0Y0xDMk9lTCsvalB3c0llZEt3TzVOZTVXNGZtUWdTOGpZa0czSkE5eE1aeWU4UDhYRHRPZkFUNW1rWlEwcmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE1NTUyCWZpbGU6UkFQdG9yXzAuMi4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjE4Cjg0dENENk50OGtvdEh0cFFOOGltUVdxc25JYnAwTDQyYnFUVzhKdHdXeVhtai9CVVZpYVlIM0ZkYzJUNlgwQTJCTTJ5eEVOaUFMakRJVUt2NTZ6TUNnPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.18/RAPtor_0.2.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXp5Wm5SbnFZSktJdUJKOHZyajlFODh4cDdwZGZZMnA5RXpYLy9WRDBudnAvcjlPYjBRa0doSG53UHAwWVhtdjdRMkRKcHZhOWNmR3FobEVLOUk5MndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE2MTY1CWZpbGU6UkFQdG9yXzAuMi4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjE5CnZQTVV4VDVkbGlqd29VUk5XOGR6Y0lYM2psSjcyME5mSnNNUkcwN1Ardzg5bFpXQVAyaTVzKyttUE10WmVWV0h5T1RaT1ptU01rVWVrTE9hdTAwWUJRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.19/RAPtor_0.2.19_x64-setup.exe"
     }
   }
 }
