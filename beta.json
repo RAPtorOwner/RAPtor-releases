@@ -1,15 +1,15 @@
 {
-  "version": "0.2.21",
-  "notes": "RAPtor 0.2.21 (beta): trades with bundles open again, My trades looks like Roblox's trade window",
-  "pub_date": "2026-11-29T13:29:13Z",
+  "version": "0.2.22",
+  "notes": "RAPtor 0.2.22 (beta): Trade log rows use Roblox-style item tiles",
+  "pub_date": "2026-11-29T14:28:33Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTIyakFJN21oVTQ5QlZRamhqWTRKa3RyQ2FzSXE2clkzUHl6MTNHcGxsWHI1UGl6bEFoTURLR1JnMkFSUEx4TkhCb3d5RGpzbzBhOEl3QmgydmlFc1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU4OTQxCWZpbGU6UkFQdG9yXzAuMi4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIxCnYrZzJPc1JTL0FBMFlTUXhPZ1cvR204UXFld0VMZmRKVHUyRjQ5TjdRLzk5dkhmUlJOODVldll0ZmthMHFxUGkrN2t6Zk9EcGhlanMwN2ozTEQxRkFRPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.21/RAPtor_0.2.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcSt3MVpYSTdqTWwzMUM3WFFDRmwvemc3Rnk3TVA3aThIMVY1YkExd2tSLzhpY2M2TklBNWJ4SlJ6cWFVQ2tGbGhtb3lHWkNhckl3ZVh0ai9tNFFXcHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYyNDk0CWZpbGU6UkFQdG9yXzAuMi4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIyCngwWGI2Z1d5ejB3MTR2SUJ1d1h1cC9YeWtYSmY3ZE9aUVFZeENreXlLUlgzUDFUbERvQmlJYVZ0SFdyOHQ2cWhkZG9hTUxNVmgwYStVUmM1MEpLOEFRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.22/RAPtor_0.2.22_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTIyakFJN21oVTQ5QlZRamhqWTRKa3RyQ2FzSXE2clkzUHl6MTNHcGxsWHI1UGl6bEFoTURLR1JnMkFSUEx4TkhCb3d5RGpzbzBhOEl3QmgydmlFc1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU4OTQxCWZpbGU6UkFQdG9yXzAuMi4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIxCnYrZzJPc1JTL0FBMFlTUXhPZ1cvR204UXFld0VMZmRKVHUyRjQ5TjdRLzk5dkhmUlJOODVldll0ZmthMHFxUGkrN2t6Zk9EcGhlanMwN2ozTEQxRkFRPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.21/RAPtor_0.2.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcSt3MVpYSTdqTWwzMUM3WFFDRmwvemc3Rnk3TVA3aThIMVY1YkExd2tSLzhpY2M2TklBNWJ4SlJ6cWFVQ2tGbGhtb3lHWkNhckl3ZVh0ai9tNFFXcHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYyNDk0CWZpbGU6UkFQdG9yXzAuMi4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIyCngwWGI2Z1d5ejB3MTR2SUJ1d1h1cC9YeWtYSmY3ZE9aUVFZeENreXlLUlgzUDFUbERvQmlJYVZ0SFdyOHQ2cWhkZG9hTUxNVmgwYStVUmM1MEpLOEFRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.22/RAPtor_0.2.22_x64-setup.exe"
     }
   }
 }
