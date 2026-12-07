@@ -1,15 +1,15 @@
 {
-  "version": "0.2.39",
-  "notes": "RAPtor 0.2.39: new Pro tools: Trade chain planner, Trading coach, Liquidity radar, early \"Possibly projected\" warnings, ready-made counters in the Inbox, All my accounts on Home; open trades show how long until they expire",
-  "pub_date": "2026-12-04T08:52:52Z",
+  "version": "0.2.41",
+  "notes": "Release 0.2.41 (beta)",
+  "pub_date": "2026-12-07T08:22:05Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTg0SW95Wmt5aFRLYm1NMDNDQ0FuckdtTW1PTzZMQVlNVDMrSndRQ3pPZWhTcUdJTE1tRi9hWkxYcFVGRjl0NDl0ZXZhZXRkakk2Sm9nN09qWVBNSUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc0MzU2CWZpbGU6UkFQdG9yXzAuMi4zOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjM5CmJBeFdncXBFckp2Tmo0T3FGUlUxRjUwWmhneFRKcWsvZEJ6clltSmYzeSsyNkNxL2xZdnVpQnlIUEhOR05SY3JWU2NWUWI2OHUxL3lTVFYvRWJqWkJBPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.39/RAPtor_0.2.39_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcS9IZk9ZQWIrUjNYMXFNRGlwNHd2anFoZFZNaE90QUd6azhNWnA1WE1FV3hpb2hQMEZaeVZ0Rk12TFZoY21QTDd2eS9RaTVBdElzbCtFbWxNWjd5L3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMxNzExCWZpbGU6UkFQdG9yXzAuMi40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQxCldTUnBNRG11UmpKSElCYWhGa24zQ0lGZXZPcWhqek1LR1F4OTNVUjIzSlNJR2pwMVhQK2FmN05SSVVpUWVnKzRLTXkrYUxTd2dCT2lUSmpoVXQrcUN3PT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.41/RAPtor_0.2.41_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTg0SW95Wmt5aFRLYm1NMDNDQ0FuckdtTW1PTzZMQVlNVDMrSndRQ3pPZWhTcUdJTE1tRi9hWkxYcFVGRjl0NDl0ZXZhZXRkakk2Sm9nN09qWVBNSUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc0MzU2CWZpbGU6UkFQdG9yXzAuMi4zOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjM5CmJBeFdncXBFckp2Tmo0T3FGUlUxRjUwWmhneFRKcWsvZEJ6clltSmYzeSsyNkNxL2xZdnVpQnlIUEhOR05SY3JWU2NWUWI2OHUxL3lTVFYvRWJqWkJBPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.39/RAPtor_0.2.39_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcS9IZk9ZQWIrUjNYMXFNRGlwNHd2anFoZFZNaE90QUd6azhNWnA1WE1FV3hpb2hQMEZaeVZ0Rk12TFZoY21QTDd2eS9RaTVBdElzbCtFbWxNWjd5L3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMxNzExCWZpbGU6UkFQdG9yXzAuMi40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQxCldTUnBNRG11UmpKSElCYWhGa24zQ0lGZXZPcWhqek1LR1F4OTNVUjIzSlNJR2pwMVhQK2FmN05SSVVpUWVnKzRLTXkrYUxTd2dCT2lUSmpoVXQrcUN3PT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.41/RAPtor_0.2.41_x64-setup.exe"
     }
   }
 }
