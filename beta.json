@@ -1,15 +1,15 @@
 {
-  "version": "0.2.55",
-  "notes": "Fresh look: graphite, no glow gradients, white pill nav (FRESH_LOOK, user)",
-  "pub_date": "2026-12-09T19:35:46Z",
+  "version": "0.2.56",
+  "notes": "Release 0.2.56 (beta): old look back + tidy settings boxes (user)",
+  "pub_date": "2026-12-09T19:53:50Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXhSZVg1VWpxdTh5cXZ0SFRoc1FQUUtUVDFvTEZobDh2VHVmTEtlb0c4bjJIVXVDV1VMeDZjSTltNzM0NUJsS0pkZ1drN0Q2NnoyZjJrME9SQk5tMVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ0OTMyCWZpbGU6UkFQdG9yXzAuMi41NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU1CmY1VFIxeUVJZlRXa2xUOFVCeFc1WlVCeWU5ckRjZnYzQUR1TC9WVHdaTGZYNWlQY2xzTEp4RHV4c21qR2ZSWGVwcHlFR0xYV3RQOUg4UUczVHlJZUJ3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.55/RAPtor_0.2.55_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXhDb3FLNWRrOGUveDBxK29uaWRzZnZKbTBpOVZYZER1STl3bkJBT2pmYUh4MGNabjVWcjlEOXIyUlcwa1ZBc3BPY3doaEh0YlcxeU44NHdUZmZtQndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ2MDE3CWZpbGU6UkFQdG9yXzAuMi41Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU2Cmx6bnpXZklIV3h6WlViTGtiOFkzU0gzb0lidjVDelZ4VHJNaVB5LzV0QUtBZExvaWE0Z0Mwb1BTWGxqSWhDY1dSRU01SlYzVHBSNHdEc1RBcEdwb0FBPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.56/RAPtor_0.2.56_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXhSZVg1VWpxdTh5cXZ0SFRoc1FQUUtUVDFvTEZobDh2VHVmTEtlb0c4bjJIVXVDV1VMeDZjSTltNzM0NUJsS0pkZ1drN0Q2NnoyZjJrME9SQk5tMVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ0OTMyCWZpbGU6UkFQdG9yXzAuMi41NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU1CmY1VFIxeUVJZlRXa2xUOFVCeFc1WlVCeWU5ckRjZnYzQUR1TC9WVHdaTGZYNWlQY2xzTEp4RHV4c21qR2ZSWGVwcHlFR0xYV3RQOUg4UUczVHlJZUJ3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.55/RAPtor_0.2.55_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXhDb3FLNWRrOGUveDBxK29uaWRzZnZKbTBpOVZYZER1STl3bkJBT2pmYUh4MGNabjVWcjlEOXIyUlcwa1ZBc3BPY3doaEh0YlcxeU44NHdUZmZtQndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ2MDE3CWZpbGU6UkFQdG9yXzAuMi41Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU2Cmx6bnpXZklIV3h6WlViTGtiOFkzU0gzb0lidjVDelZ4VHJNaVB5LzV0QUtBZExvaWE0Z0Mwb1BTWGxqSWhDY1dSRU01SlYzVHBSNHdEc1RBcEdwb0FBPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.56/RAPtor_0.2.56_x64-setup.exe"
     }
   }
 }
