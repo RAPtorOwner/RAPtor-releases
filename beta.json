@@ -1,15 +1,15 @@
 {
-  "version": "0.2.54",
-  "notes": "Unpair in the extension also unpairs the app; Trade ads full width (user)",
-  "pub_date": "2026-12-09T19:15:25Z",
+  "version": "0.2.55",
+  "notes": "Fresh look: graphite, no glow gradients, white pill nav (FRESH_LOOK, user)",
+  "pub_date": "2026-12-09T19:35:46Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcStZenNoMVZVNWNrZHV0WCs3VXNRVFNGMjZleUQ2TXQvNG9SQ0NNQnhrb2JuNXc3OU9WM1VTOUxGSk5UZjBnUVNkQjRISWFNL05MZEdnMmFWeFE4SlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQzNzAxCWZpbGU6UkFQdG9yXzAuMi41NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU0CnYzNWRyS0creW15VUpZV2cxMWQ0VW52UmJzVFdBWWtRdkMrVHZlb0YxVSs4Q0ROczRRM1FWcDNsU0NYMlhqekdYZFY2QlRnV21XR0VHVnhJL2UxZ0RnPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.54/RAPtor_0.2.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXhSZVg1VWpxdTh5cXZ0SFRoc1FQUUtUVDFvTEZobDh2VHVmTEtlb0c4bjJIVXVDV1VMeDZjSTltNzM0NUJsS0pkZ1drN0Q2NnoyZjJrME9SQk5tMVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ0OTMyCWZpbGU6UkFQdG9yXzAuMi41NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU1CmY1VFIxeUVJZlRXa2xUOFVCeFc1WlVCeWU5ckRjZnYzQUR1TC9WVHdaTGZYNWlQY2xzTEp4RHV4c21qR2ZSWGVwcHlFR0xYV3RQOUg4UUczVHlJZUJ3PT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.55/RAPtor_0.2.55_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcStZenNoMVZVNWNrZHV0WCs3VXNRVFNGMjZleUQ2TXQvNG9SQ0NNQnhrb2JuNXc3OU9WM1VTOUxGSk5UZjBnUVNkQjRISWFNL05MZEdnMmFWeFE4SlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQzNzAxCWZpbGU6UkFQdG9yXzAuMi41NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU0CnYzNWRyS0creW15VUpZV2cxMWQ0VW52UmJzVFdBWWtRdkMrVHZlb0YxVSs4Q0ROczRRM1FWcDNsU0NYMlhqekdYZFY2QlRnV21XR0VHVnhJL2UxZ0RnPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.54/RAPtor_0.2.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXhSZVg1VWpxdTh5cXZ0SFRoc1FQUUtUVDFvTEZobDh2VHVmTEtlb0c4bjJIVXVDV1VMeDZjSTltNzM0NUJsS0pkZ1drN0Q2NnoyZjJrME9SQk5tMVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ0OTMyCWZpbGU6UkFQdG9yXzAuMi41NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU1CmY1VFIxeUVJZlRXa2xUOFVCeFc1WlVCeWU5ckRjZnYzQUR1TC9WVHdaTGZYNWlQY2xzTEp4RHV4c21qR2ZSWGVwcHlFR0xYV3RQOUg4UUczVHlJZUJ3PT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.55/RAPtor_0.2.55_x64-setup.exe"
     }
   }
 }
