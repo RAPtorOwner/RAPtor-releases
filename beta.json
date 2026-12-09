@@ -1,15 +1,15 @@
 {
-  "version": "0.2.57",
-  "notes": "Old sidebar look back, upgrades = you add overpay, \"Trade finder\" tab name",
-  "pub_date": "2026-12-09T23:11:47Z",
+  "version": "0.2.58",
+  "notes": "Release 0.2.58 (beta): old sidebar look, Trade finder tab, upgrades = you add overpay",
+  "pub_date": "2026-12-09T23:39:18Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTRmM2VVcFpvRlRtbU5ZTkcvYjhVYzl6Smc0RXU3aUdrb1F6RmJsMTRQSEtkdFVuT2Q3MlM1cGVaOE1nN2tRR2ZqcTBZTmloM21XUVZldVpVTFdaVFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU3ODkxCWZpbGU6UkFQdG9yXzAuMi41N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU3Cm1BU1FCNUpFMkFWWEpJWVpRTWFPTHdhbWprZDdybWIzTjA0RTd3M2ZCM2UyR083VHhQWHdzQlNlK0ZCMGZnbHRHdzVnV2dmNVE5QWtpNC9zNnUzbUFnPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.57/RAPtor_0.2.57_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcS9jd0QyL3Q2eVd3NkNHZWl3Tm01NmNhYWVRYWkzUmFHVldtanZVYkw3VWl2N3ovNWdKbG44a3RXRGpsbDlKLzFOQ21jMmN3c1dic3BaWFVjYnhQY3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU5NTQ2CWZpbGU6UkFQdG9yXzAuMi41OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU4CkhxeWoxSU50WlFyYjB1RlljSHNQdlFoOFUrQUdBVmprbXpwdUhXNnRhczY3QXhCZjQyQzRuNyt3TzRrTDhNaTE3Y0ZVcS9XaGdlZUZuNjg2NDVIL0FRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.58/RAPtor_0.2.58_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTRmM2VVcFpvRlRtbU5ZTkcvYjhVYzl6Smc0RXU3aUdrb1F6RmJsMTRQSEtkdFVuT2Q3MlM1cGVaOE1nN2tRR2ZqcTBZTmloM21XUVZldVpVTFdaVFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU3ODkxCWZpbGU6UkFQdG9yXzAuMi41N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU3Cm1BU1FCNUpFMkFWWEpJWVpRTWFPTHdhbWprZDdybWIzTjA0RTd3M2ZCM2UyR083VHhQWHdzQlNlK0ZCMGZnbHRHdzVnV2dmNVE5QWtpNC9zNnUzbUFnPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.57/RAPtor_0.2.57_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcS9jd0QyL3Q2eVd3NkNHZWl3Tm01NmNhYWVRYWkzUmFHVldtanZVYkw3VWl2N3ovNWdKbG44a3RXRGpsbDlKLzFOQ21jMmN3c1dic3BaWFVjYnhQY3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU5NTQ2CWZpbGU6UkFQdG9yXzAuMi41OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU4CkhxeWoxSU50WlFyYjB1RlljSHNQdlFoOFUrQUdBVmprbXpwdUhXNnRhczY3QXhCZjQyQzRuNyt3TzRrTDhNaTE3Y0ZVcS9XaGdlZUZuNjg2NDVIL0FRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.58/RAPtor_0.2.58_x64-setup.exe"
     }
   }
 }
