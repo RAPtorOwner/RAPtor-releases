@@ -1,15 +1,15 @@
 {
-  "version": "0.2.49",
-  "notes": "Release 0.2.49 (beta)",
-  "pub_date": "2026-12-09T14:29:32Z",
+  "version": "0.2.50",
+  "notes": "Release 0.2.50 (beta)",
+  "pub_date": "2026-12-09T14:51:52Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTh4aWJmaWh4OERpcmVrOUxiVUgvcllvSkgxVldMTk5CUHZkRklVM0JFOTFlNE5rUmhWek1pMlAyTHNkbFdxRCtoNXNyVGpDRXNjUFJ0QlFQRFJPUHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NTU4CWZpbGU6UkFQdG9yXzAuMi40OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQ5CkF3WG9YTm10andPYWVSNFg3MmtMTU12cXFCbzFqbEtSczZsUlJkYlRjT2xEdXdCVzBIellOUUJ6Tm5CTzFjNGVFS3RIcFZkbE9UOHdsRFJxNGNSOUR3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.49/RAPtor_0.2.49_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTBaNWZtazQ1TWx5Mmdyd1drbEg1NGpZNjVBOTM2dnhMbTZJSEZBZ29Lc1ovQ0pGMFdFRWN0bEF4ckMvOEFMU1F5UUhWNHl3QjBGVFF2QWlla09wTmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI3ODk3CWZpbGU6UkFQdG9yXzAuMi41MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUwCmQrcXhDaDF1cG5KOUtEMnh1b0Vxa0pPb3A5YS83YVlDRWpjWlFGQU1HdUN1RmVCdFBWc2MwVExpWGpIK0hoWnlzSjlYL1ZMUHdLYmNmRDVjZm9jbkJ3PT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.50/RAPtor_0.2.50_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTh4aWJmaWh4OERpcmVrOUxiVUgvcllvSkgxVldMTk5CUHZkRklVM0JFOTFlNE5rUmhWek1pMlAyTHNkbFdxRCtoNXNyVGpDRXNjUFJ0QlFQRFJPUHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NTU4CWZpbGU6UkFQdG9yXzAuMi40OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQ5CkF3WG9YTm10andPYWVSNFg3MmtMTU12cXFCbzFqbEtSczZsUlJkYlRjT2xEdXdCVzBIellOUUJ6Tm5CTzFjNGVFS3RIcFZkbE9UOHdsRFJxNGNSOUR3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.49/RAPtor_0.2.49_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTBaNWZtazQ1TWx5Mmdyd1drbEg1NGpZNjVBOTM2dnhMbTZJSEZBZ29Lc1ovQ0pGMFdFRWN0bEF4ckMvOEFMU1F5UUhWNHl3QjBGVFF2QWlla09wTmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI3ODk3CWZpbGU6UkFQdG9yXzAuMi41MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUwCmQrcXhDaDF1cG5KOUtEMnh1b0Vxa0pPb3A5YS83YVlDRWpjWlFGQU1HdUN1RmVCdFBWc2MwVExpWGpIK0hoWnlzSjlYL1ZMUHdLYmNmRDVjZm9jbkJ3PT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.50/RAPtor_0.2.50_x64-setup.exe"
     }
   }
 }
