@@ -1,15 +1,15 @@
 {
-  "version": "0.2.62",
-  "notes": "Release 0.2.62 (beta): Value changes page, nicer Trade finder, radars off",
-  "pub_date": "2026-12-10T15:12:53Z",
+  "version": "0.2.63",
+  "notes": "Release 0.2.63 (beta): Notifications page, faster page loading",
+  "pub_date": "2026-12-10T22:30:11Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTFhaE1LVGFReVQ0bzAzQkJzQWF1b2RoWGM1d2Q4ME5oL0tNZFdFRmtlT0lCNGtVUXpYTmdVY24yL1ZrZFhVd0JsQ2RPVEEvM0VPSjczOFZkaWo3Y0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE1NTQ0CWZpbGU6UkFQdG9yXzAuMi42Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYyClg0UjkzSW1rc3J6ek96NEJSZGhQTVI5Um9vbGJhSFVyZUl3YUFkcG5qZlFQeVR4TWg0Qm1EK2NqZzhXb3Q1ZWVkNXVPMHpsRno4UmdEZlo2L2VMU0J3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.62/RAPtor_0.2.62_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTB3TkpkbDQrcHZ2Ui9zQjVjN3djR1lWZkZFTE0zSWluZmdTQU40R09pTURMWXlKQnExUnc4QzRSdlVPOEVKNFFuUnJzV3FZYmx5bDNiRFNLZ1NTdEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQxNzk2CWZpbGU6UkFQdG9yXzAuMi42M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYzCldPUk1nSVptV0VBZTYyOGNGY0lmaHhnWkxlWjFXQUh3WFVldHgvRUFYYWRkR1ViWUNNNnhpOXZUbzZjVEhBRHJ2V1hCWUxSNm1DNm9MMmprK0gyY0RnPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.63/RAPtor_0.2.63_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTFhaE1LVGFReVQ0bzAzQkJzQWF1b2RoWGM1d2Q4ME5oL0tNZFdFRmtlT0lCNGtVUXpYTmdVY24yL1ZrZFhVd0JsQ2RPVEEvM0VPSjczOFZkaWo3Y0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE1NTQ0CWZpbGU6UkFQdG9yXzAuMi42Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYyClg0UjkzSW1rc3J6ek96NEJSZGhQTVI5Um9vbGJhSFVyZUl3YUFkcG5qZlFQeVR4TWg0Qm1EK2NqZzhXb3Q1ZWVkNXVPMHpsRno4UmdEZlo2L2VMU0J3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.62/RAPtor_0.2.62_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTB3TkpkbDQrcHZ2Ui9zQjVjN3djR1lWZkZFTE0zSWluZmdTQU40R09pTURMWXlKQnExUnc4QzRSdlVPOEVKNFFuUnJzV3FZYmx5bDNiRFNLZ1NTdEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQxNzk2CWZpbGU6UkFQdG9yXzAuMi42M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYzCldPUk1nSVptV0VBZTYyOGNGY0lmaHhnWkxlWjFXQUh3WFVldHgvRUFYYWRkR1ViWUNNNnhpOXZUbzZjVEhBRHJ2V1hCWUxSNm1DNm9MMmprK0gyY0RnPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.63/RAPtor_0.2.63_x64-setup.exe"
     }
   }
 }
