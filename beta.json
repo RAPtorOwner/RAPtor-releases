@@ -1,15 +1,15 @@
 {
-  "version": "0.2.59",
-  "notes": "Release 0.2.59 (beta): chart works by finger on phones, People who want your item uses your min %",
-  "pub_date": "2026-12-09T23:57:17Z",
+  "version": "0.2.60",
+  "notes": "Demand decides who adds overpay: ext 0.9.91 finder + app 0.2.60 (beta) downgrade ranges",
+  "pub_date": "2026-12-10T13:26:50Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTc3RURxUFBCVmtOYkpMTU93czJZK2QycDRWLzRPdy9acXM5TDFvcXFNclp0NzgxQXdTdGhCcDVlS004YmM2S0U1b2trTm9PYTQwMDVJZzlhMnU4REF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODYwNjI0CWZpbGU6UkFQdG9yXzAuMi41OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU5CksyWW5iR1E1Wnd3YTIrajBaV1E3YVBNbXpNMUhWRld3cG1tcENPS0d1Nm5hM0RTZ2V6OVNaQ0QxTVg0L0pZc3FOT2ZkY1FXMHY0bi9kNjlUR05JVkJBPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.59/RAPtor_0.2.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcStPOG9mUjlUMHc5S3NUS1p5YTNoRm40QjFlV1NJREk4Z0JPUWhUUkxFSStTbkRzZkRTbk44T29NWFBqdExnWkJpRlgrTFczNk9XT09NdjBZRzlBVXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA5MTc2CWZpbGU6UkFQdG9yXzAuMi42MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYwCjd6dmRzWGZETFlLemdSbFRDZzdnWUlwaDlhRFZMdWdZMVJRY2hmZC9KR1BTL2NlMU5sVGFUUDNzR0lsUjJraGprUi9abUVvYTYycU1EVEdVMGF1akJ3PT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.60/RAPtor_0.2.60_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcTc3RURxUFBCVmtOYkpMTU93czJZK2QycDRWLzRPdy9acXM5TDFvcXFNclp0NzgxQXdTdGhCcDVlS004YmM2S0U1b2trTm9PYTQwMDVJZzlhMnU4REF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODYwNjI0CWZpbGU6UkFQdG9yXzAuMi41OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjU5CksyWW5iR1E1Wnd3YTIrajBaV1E3YVBNbXpNMUhWRld3cG1tcENPS0d1Nm5hM0RTZ2V6OVNaQ0QxTVg0L0pZc3FOT2ZkY1FXMHY0bi9kNjlUR05JVkJBPT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.59/RAPtor_0.2.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcStPOG9mUjlUMHc5S3NUS1p5YTNoRm40QjFlV1NJREk4Z0JPUWhUUkxFSStTbkRzZkRTbk44T29NWFBqdExnWkJpRlgrTFczNk9XT09NdjBZRzlBVXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA5MTc2CWZpbGU6UkFQdG9yXzAuMi42MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYwCjd6dmRzWGZETFlLemdSbFRDZzdnWUlwaDlhRFZMdWdZMVJRY2hmZC9KR1BTL2NlMU5sVGFUUDNzR0lsUjJraGprUi9abUVvYTYycU1EVEdVMGF1akJ3PT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.60/RAPtor_0.2.60_x64-setup.exe"
     }
   }
 }
