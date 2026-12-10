@@ -1,15 +1,15 @@
 {
-  "version": "0.2.60",
-  "notes": "Demand decides who adds overpay: ext 0.9.91 finder + app 0.2.60 (beta) downgrade ranges",
-  "pub_date": "2026-12-10T13:26:50Z",
+  "version": "0.2.61",
+  "notes": "Release 0.2.61 (beta): Top bar look back",
+  "pub_date": "2026-12-10T14:30:59Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcStPOG9mUjlUMHc5S3NUS1p5YTNoRm40QjFlV1NJREk4Z0JPUWhUUkxFSStTbkRzZkRTbk44T29NWFBqdExnWkJpRlgrTFczNk9XT09NdjBZRzlBVXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA5MTc2CWZpbGU6UkFQdG9yXzAuMi42MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYwCjd6dmRzWGZETFlLemdSbFRDZzdnWUlwaDlhRFZMdWdZMVJRY2hmZC9KR1BTL2NlMU5sVGFUUDNzR0lsUjJraGprUi9abUVvYTYycU1EVEdVMGF1akJ3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.60/RAPtor_0.2.60_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXdNQWhTeE9zeGdIYVFDOC9oblUwNFQ2cHlkc1Q1Zk9Dc09MZjJlZEM0UnhjNUFGWmF4MWdhVEN1cU9od3I3Vzh6aFdhZlEzdXRYdXUzQ0hCNGZpbWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTEzMDQyCWZpbGU6UkFQdG9yXzAuMi42MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYxCjlGenVpaVFpTkVjdnpzVFE5NllIbE5QMVZRUXNhTGhSdmJjY2xrOFN6YkVxNjg1VjI4ZzdLSXRPM3FtSk9IZitPWUVTK3h2ODYvTWt2OFkyMi9YSEFRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.61/RAPtor_0.2.61_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcStPOG9mUjlUMHc5S3NUS1p5YTNoRm40QjFlV1NJREk4Z0JPUWhUUkxFSStTbkRzZkRTbk44T29NWFBqdExnWkJpRlgrTFczNk9XT09NdjBZRzlBVXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA5MTc2CWZpbGU6UkFQdG9yXzAuMi42MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYwCjd6dmRzWGZETFlLemdSbFRDZzdnWUlwaDlhRFZMdWdZMVJRY2hmZC9KR1BTL2NlMU5sVGFUUDNzR0lsUjJraGprUi9abUVvYTYycU1EVEdVMGF1akJ3PT0K",
-      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.60/RAPtor_0.2.60_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMUJ4d3RTbTdHcXdNQWhTeE9zeGdIYVFDOC9oblUwNFQ2cHlkc1Q1Zk9Dc09MZjJlZEM0UnhjNUFGWmF4MWdhVEN1cU9od3I3Vzh6aFdhZlEzdXRYdXUzQ0hCNGZpbWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTEzMDQyCWZpbGU6UkFQdG9yXzAuMi42MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYxCjlGenVpaVFpTkVjdnpzVFE5NllIbE5QMVZRUXNhTGhSdmJjY2xrOFN6YkVxNjg1VjI4ZzdLSXRPM3FtSk9IZitPWUVTK3h2ODYvTWt2OFkyMi9YSEFRPT0K",
+      "url": "https://github.com/RAPtorOwner/RAPtor-releases/releases/download/v0.2.61/RAPtor_0.2.61_x64-setup.exe"
     }
   }
 }
